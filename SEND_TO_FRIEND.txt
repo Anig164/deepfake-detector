@@ -1,0 +1,77 @@
+================================================================================
+DEEPFAKE DETECTOR - FILES TO SEND TO YOUR FRIEND
+================================================================================
+
+📦 QUICK SUMMARY:
+
+Send these files/folders to your friend:
+
+ESSENTIAL (Must Send):
+✅ deepfake_detector_app.py
+✅ complete_system.py  
+✅ requirements.txt
+✅ README.md
+✅ FRIEND_SETUP_GUIDE.md
+✅ src/ folder (with all subfolders)
+✅ models/ folder (with .pth file - ~130MB)
+
+OPTIONAL (Nice to Have):
+📁 test_videos/ folder (2-3 sample videos)
+📁 benchmark_pytorch_vs_onnx.py
+📁 batch_test.py
+
+TOTAL SIZE: ~150MB
+
+================================================================================
+EASIEST WAY TO SEND:
+================================================================================
+
+METHOD 1: Google Drive (Recommended)
+1. Upload the folder to Google Drive
+2. Right-click → "Get link" → "Anyone with link can view"
+3. Send link to friend
+
+METHOD 2: WeTransfer (No account needed)
+1. Go to wetransfer.com
+2. Upload ZIP file
+3. Enter friend's email
+4. Done!
+
+================================================================================
+WHAT YOUR FRIEND NEEDS TO DO:
+================================================================================
+
+1. Install Python 3.8+ (if not already installed)
+2. Extract the files
+3. Open terminal/command prompt
+4. Run: pip install -r requirements.txt
+5. Run: python3 deepfake_detector_app.py
+6. Done! App will open
+
+Full instructions are in FRIEND_SETUP_GUIDE.md
+
+================================================================================
+MESSAGE TO SEND WITH FILES:
+================================================================================
+
+Hey! Here's the Deepfake Detector app.
+
+Setup is easy:
+1. Extract the ZIP
+2. Open FRIEND_SETUP_GUIDE.md
+3. Follow the steps (~5 min setup)
+4. Run: python3 deepfake_detector_app.py
+
+Features:
+✅ 93% accuracy
+✅ Works offline (no internet needed!)
+✅ Fast mode (~0.4s) or Accurate mode (~2.5s)
+✅ Explainable AI with heatmaps
+
+Try the sample videos in test_videos/ folder!
+
+Any issues? Check FRIEND_SETUP_GUIDE.md troubleshooting section.
+
+Enjoy! 🎉
+
+================================================================================

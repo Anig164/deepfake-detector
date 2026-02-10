@@ -1,0 +1,24 @@
+# Privacy-Preserving Deepfake Detector - Dependencies
+
+# Core ML Libraries
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Numerical Computing
+numpy>=1.24.0
+
+# ONNX Runtime (for optimized inference)
+onnxruntime>=1.16.0
+
+# Optional: For ONNX export
+# onnx>=1.14.0
+# onnxscript>=0.1.0
+
+# Note: Tkinter is included with Python on Windows/Mac
+# Linux users: sudo apt install python3-tk
